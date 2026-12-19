@@ -5,7 +5,6 @@
 **Version:** v0.0.3  
 **Date:** December 17, 2026  
 **ORCID:** [0009-0002-2585-4849](https://orcid.org/0009-0002-2585-4849)  
-**Mathematical analysis and documentation:** AI-assisted mathematical analysis and drafting.  
 **DOI:** [10.5281/zenodo.25383798](https://doi.org/10.5281/zenodo.25383798)
 
 [English PDF](Cuboid_Construction_EN.pdf) | [Deutsche Fassung (PDF)](Quaderkonstruktion_DE.pdf)
